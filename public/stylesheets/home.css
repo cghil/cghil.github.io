@@ -58,7 +58,7 @@
 .say-hello a { font: 1.7rem var(--font-serif); text-decoration: none; letter-spacing: -.04em; }
 .home .site-footer { font-size: .75rem; padding-block: 1.5rem; }
 @media (prefers-reduced-motion: no-preference) {
-  .ocean-lines { animation: tide 9s ease-in-out infinite alternate; }
+  .ocean-lines { animation: tide calc(9s / 2.75) ease-in-out infinite alternate; }
   .coast-figure[data-paused="true"] .ocean-lines { animation-play-state: paused; }
   .project-expand { transition: transform 220ms ease, background 220ms ease; }
   .hero-copy, .coast-figure { animation: hero-rise 800ms ease both; }
