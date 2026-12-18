@@ -1,11 +1,11 @@
 :root {
-  --ink: #152028;
-  --mist: #F3F6F8;
-  --slate: #5C6B76;
-  --line: #D5DEE5;
-  --pacific: #1F6F8B;
-  --pacific-deep: #15566C;
-  --salt: #FFFFFF;
+  --ink: #183c43;
+  --mist: #eeece3;
+  --slate: #586a68;
+  --line: #d8dacf;
+  --pacific: #24646b;
+  --pacific-deep: #174b52;
+  --salt: #faf8f1;
   --measure: 40rem;
   --page: min(68rem, calc(100% - 3rem));
   --font-sans: "IBM Plex Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -26,10 +26,7 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  background:
-    radial-gradient(ellipse 120% 60% at 0% -10%, rgba(31, 111, 139, 0.08), transparent 55%),
-    linear-gradient(180deg, var(--mist) 0%, var(--salt) 38%, var(--mist) 100%);
-  background-attachment: fixed;
+  background: var(--salt);
   font-family: var(--font-sans);
   font-size: 1.0625rem;
   line-height: 1.6;
@@ -550,3 +547,19 @@ a:focus-visible,
     padding: 2.5rem 0;
   }
 }
+
+/* Pacifica studio: shared typography and navigation. */
+::selection { background: #dce5d9; color: var(--ink); }
+.site-header { padding-block: 1.8rem; }
+.site-mark { font-family: var(--font-serif); font-size: 1.2rem; letter-spacing: -.04em; }
+.site-nav a { padding-block: .4rem; }
+.page-intro h1, .article-title, .resume-header h1 { font-family: var(--font-serif); font-weight: 400; }
+.page-intro h1 { font-size: clamp(3rem, 7vw, 4.75rem); }
+.page-intro { margin-top: 1.5rem; }
+.about-intro .profile-photo { border-radius: 50% 50% 2px 2px; }
+.writing-index .post-list > li { padding-block: 1.2rem; border-top: 1px solid var(--line); }
+.writing-index .post-title { font-family: var(--font-serif); font-size: 1.6rem; line-height: 1.25; }
+:where(button, summary):focus-visible { outline: 2px solid var(--pacific); outline-offset: 5px; }
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 10; padding: .6rem 1rem; background: var(--ink); color: var(--salt); }
+.skip-link:focus { top: 1rem; color: var(--salt); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

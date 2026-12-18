@@ -10,8 +10,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/public/stylesheets/site.css">
+  <link rel="stylesheet" href="/public/stylesheets/home.css">
 </head>
-<body>
+<body class="home">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="site-mark" href="/">Corey Ghilarducci</a>
     <nav class="site-nav" aria-label="Primary">
@@ -23,40 +25,83 @@
     </nav>
   </header>
 
-  <main class="site-main">
-    <section class="hero" aria-labelledby="hero-name">
-      <h1 class="hero-name" id="hero-name">Corey Ghilarducci</h1>
-      <p class="hero-role">Senior Software Engineer</p>
-      <p class="hero-lede">I ship developer-facing systems and AI product at Box — with a decade of diagnosing integrations, clarifying ambiguous requirements, and writing things down so teams can move.</p>
-      <div class="hero-actions">
-        <a class="button" href="/writing/">Writing</a>
-        <a class="button button-secondary" href="mailto:cghilarducci@gmail.com">Email</a>
+  <main class="site-main" id="main">
+    <section class="studio-hero" aria-labelledby="hero-name">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="location-dot" aria-hidden="true"></span> Software engineer · Pacifica, California</p>
+        <h1 id="hero-name">Making complex<br>things feel<br><em>simple.</em></h1>
+        <p class="studio-lede">I’m Corey. I build developer-facing systems and AI product at Box, and write about what I learn along the way.</p>
+        <div class="hero-actions">
+          <a class="button" href="#selected-work">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="mailto:cghilarducci@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="coast-figure">
+        <div class="coast-art">
+          <svg viewBox="0 0 480 550" role="img" aria-labelledby="coast-title coast-desc">
+            <title id="coast-title">A little of the Pacific</title>
+            <desc id="coast-desc">An abstract coastal print: a pale sun over rolling headlands, with contour lines tracing the ocean.</desc>
+            <defs>
+              <clipPath id="coast-clip"><path d="M0 240 A240 240 0 0 1 480 240 V550 H0Z"/></clipPath>
+              <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#477b7c"/><stop offset="1" stop-color="#193f49"/></linearGradient>
+              <pattern id="paper" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".6" fill="#faf8f1" opacity=".16"/></pattern>
+            </defs>
+            <g clip-path="url(#coast-clip)">
+              <path fill="#e6e9de" d="M0 0H480V550H0Z"/>
+              <circle cx="326" cy="131" r="47" fill="#e3bc81"/>
+              <path d="M-20 251 Q80 200 185 233 T500 208 V550 H-20Z" fill="#b7c7b9"/>
+              <path d="M-20 284 Q83 233 182 263 T500 242 V550 H-20Z" fill="#8fae9f"/>
+              <path d="M-20 314 Q100 255 214 286 T500 263 V550 H-20Z" fill="url(#sea)"/>
+              <g class="ocean-lines" fill="none" stroke="#c1d5c9" stroke-width="1" opacity=".55">
+                <path d="M-70 326 Q65 274 200 310 T540 284"/>
+                <path d="M-70 345 Q65 293 200 329 T540 303"/>
+                <path d="M-70 364 Q65 312 200 348 T540 322"/>
+                <path d="M-70 383 Q65 331 200 367 T540 341"/>
+                <path d="M-70 402 Q65 350 200 386 T540 360"/>
+                <path d="M-70 421 Q65 369 200 405 T540 379"/>
+                <path d="M-70 440 Q65 388 200 424 T540 398"/>
+                <path d="M-70 459 Q65 407 200 443 T540 417"/>
+                <path d="M-70 478 Q65 426 200 462 T540 436"/>
+                <path d="M-70 497 Q65 445 200 481 T540 455"/>
+                <path d="M-70 516 Q65 464 200 500 T540 474"/>
+                <path d="M-70 535 Q65 483 200 519 T540 493"/>
+                <path d="M-70 554 Q65 502 200 538 T540 512"/>
+                <path d="M-70 573 Q65 521 200 557 T540 531"/>
+              </g>
+              <path d="M-35 308 Q20 293 67 333 Q110 368 152 383 Q188 394 165 422 Q144 449 202 470 Q256 495 290 550 H-35Z" fill="#d9d6bc"/>
+              <path d="M-35 326 Q14 309 53 346 Q92 387 135 399 Q157 410 138 433 Q125 463 179 487 Q224 510 251 550" fill="none" stroke="#a7b4a0" stroke-width="1.3"/>
+              <path d="M-35 349 Q5 329 34 362 Q70 405 112 418 Q127 425 113 449 Q107 476 151 502 Q188 520 211 550" fill="none" stroke="#a7b4a0" stroke-width="1.3"/>
+              <path d="M-35 373 Q-4 352 16 382 Q46 422 87 437 Q96 441 91 465 Q93 490 124 516 L164 550" fill="none" stroke="#a7b4a0" stroke-width="1.3"/>
+              <path fill="url(#paper)" d="M0 0H480V550H0Z"/>
+              <g fill="none" stroke="#385958" stroke-width="1.5"><path d="M112 153q7-7 14 0q7-7 14 0"/><path d="M148 173q5-5 10 0q5-5 10 0"/></g>
+            </g>
+          </svg>
+          <span class="coast-stamp" aria-hidden="true">THE PACIFIC<br>37°38′ N · 122°29′ W</span>
+        </div>
+        <figcaption><span>A little perspective from the coast.</span><button class="motion-toggle" type="button" aria-pressed="false" hidden>Pause waves</button></figcaption>
+      </figure>
+    </section>
+
+    <section class="studio-section work-section" id="selected-work" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / Selected work</p><h2 id="work-title">Built with care.<br>Shipped to people.</h2></div><p>From the first API contract to the details that make a product work.</p></div>
+      <div class="project-list">
+        <details class="project">
+          <summary><span class="project-number">01</span><span class="project-heading"><span class="work-meta">Box AI · 2025</span><span class="project-title">A home for better prompts</span><span class="project-subtitle">Prompt Library service</span></span><span class="project-tag">Java / GraphQL</span><span class="project-expand" aria-hidden="true">+</span></summary>
+          <div class="project-story"><div><h3>The work</h3><p>Designed and built the Spring/Java service behind Box AI’s Prompt Library, including GraphQL CRUD.</p></div><div><h3>The outcome</h3><p>From first commit to production in eight weeks, through general availability.</p></div><a class="text-link" href="/resume/">More about my experience ↗</a></div>
+        </details>
+        <details class="project">
+          <summary><span class="project-number">02</span><span class="project-heading"><span class="work-meta">Box Workflow · 2020–2025</span><span class="project-title">Getting the foundations right</span><span class="project-subtitle">Forms data model &amp; validation</span></span><span class="project-tag">Data / Validation</span><span class="project-expand" aria-hidden="true">+</span></summary>
+          <div class="project-story"><div><h3>The work</h3><p>Defined the Box Forms data model and Joi validation schema, giving frontend and middleware a shared set of rules.</p></div><div><h3>The outcome</h3><p>Consistent validation across both layers through the product’s general availability.</p></div><a class="text-link" href="/resume/">More about my experience ↗</a></div>
+        </details>
+        <details class="project">
+          <summary><span class="project-number">03</span><span class="project-heading"><span class="work-meta">Developer tooling · 2017</span><span class="project-title">Less friction. More building.</span><span class="project-subtitle">box-tokener</span></span><span class="project-tag">Node.js / CLI</span><span class="project-expand" aria-hidden="true">+</span></summary>
+          <div class="project-story"><div><h3>The problem</h3><p>Recurring confusion around JWT and app users made getting started with the Box API harder than it needed to be.</p></div><div><h3>The outcome</h3><p>A published Node.js CLI and developer tutorial for generating Box API tokens.</p></div><a class="text-link" href="https://medium.com/@Box_Developers/box-tokener-a-node-js-command-line-tool-to-generate-box-api-tokens-8391a5e0b405">Read the tutorial ↗</a></div>
+        </details>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="work-title">
-      <h2 class="section-title" id="work-title">Selected work</h2>
-      <ul class="work-list">
-        <li class="work-item">
-          <span class="work-meta">Box AI · 2025</span>
-          <h3>Prompt Library service</h3>
-          <p>Designed and built the Spring/Java service behind Box AI’s Prompt Library — GraphQL CRUD from first commit to production in eight weeks, through general availability.</p>
-        </li>
-        <li class="work-item">
-          <span class="work-meta">Box Workflow · 2020–2025</span>
-          <h3>Forms data model &amp; validation</h3>
-          <p>Defined the Box Forms data model and Joi validation schema so frontend and middleware enforced the same rules through the product’s general availability.</p>
-        </li>
-        <li class="work-item">
-          <span class="work-meta">Developer tooling · 2017</span>
-          <h3>box-tokener</h3>
-          <p>Turned recurring JWT and app-user confusion into a published Node.js CLI and developer tutorial for generating Box API tokens.</p>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section" aria-labelledby="writing-title">
-      <h2 class="section-title" id="writing-title">Writing</h2>
+    <section class="studio-section writing-section" aria-labelledby="writing-title">
+      <div class="section-heading"><div><p class="eyebrow">02 / Field notes</p><h2 id="writing-title">Things worth writing down.</h2></div><a class="text-link" href="/writing/">All writing ↗</a></div>
       <ul class="post-list">
         <li>
           <a href="/writing/automated-architecture-review/">
@@ -87,18 +132,11 @@
           </a>
         </li>
       </ul>
-      <a class="section-more" href="/writing/">All writing</a>
     </section>
 
-    <section class="section contact-block" aria-labelledby="contact-title">
-      <h2 class="section-title" id="contact-title">Contact</h2>
-      <p>Based in Pacifica, CA. Open to conversations about partner engineering, integrations, and shipping clear technical product.</p>
-      <div class="contact-links">
-        <a href="mailto:cghilarducci@gmail.com">cghilarducci@gmail.com</a>
-        <a href="https://www.linkedin.com/in/coreyghilarducci/">LinkedIn</a>
-        <a href="https://github.com/cghil">GitHub</a>
-        <a href="/resume/">Resume</a>
-      </div>
+    <section class="studio-section about-section" aria-labelledby="contact-title">
+      <div class="portrait-wrap"><img src="/public/images/profile.jpg" alt="Corey outdoors in Pacifica, smiling in a cream sweater" width="1400" height="932" loading="lazy" decoding="async"><span class="portrait-caption">Away from the keyboard, in Pacifica.</span></div>
+      <div class="about-copy"><p class="eyebrow">03 / A little more human</p><h2 id="contact-title">Good systems.<br>Clear thinking.<br><em>A little ocean air.</em></h2><p>A decade at Box has taken me from developer support to workflow products and AI. The thread through it all: turning friction into something useful.</p><p>Outside of work, it’s basketball, history podcasts, and life on the California coast.</p><a class="text-link" href="/about/">More about me ↗</a><div class="say-hello"><span>Have something in mind?</span><a href="mailto:cghilarducci@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a></div></div>
     </section>
   </main>
 
@@ -112,5 +150,6 @@
       </span>
     </div>
   </footer>
+  <script src="/public/javascript/home.js" defer></script>
 </body>
 </html>
